@@ -1,0 +1,1 @@
+Listens on a Unix socket for battery telemetry CSV chunks, detects UTF-8 or Latin-1 encoding, and flushes plain text status lines.
