@@ -1,0 +1,10 @@
+__pycache__/
+.DS_Store
+.env.local
+.mypy_cache/
+.obsidian/workspace.json
+.vscode/
+coverage/
+dist/
+Thumbs.db
+tmp/
